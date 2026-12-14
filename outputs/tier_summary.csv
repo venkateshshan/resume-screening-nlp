@@ -1,0 +1,4 @@
+tier,candidates,strong_fit,share_of_pool,precision,share_of_all_strong
+Reject,49821,247,0.8304,0.005,0.0444
+Review,8673,4011,0.1446,0.4625,0.7215
+Shortlist,1506,1301,0.0251,0.8639,0.234

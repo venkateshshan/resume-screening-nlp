@@ -1,0 +1,10 @@
+method,ndcg_50,precision_50,map_strong,auc_strong,review_effort_90
+Keyword match (basic ATS),0.752,0.508,0.492,0.914,0.222
+"TF-IDF, raw text",0.737,0.482,0.479,0.901,0.245
+"TF-IDF, cleaned text",0.738,0.488,0.474,0.899,0.245
+Word embeddings (spaCy),0.755,0.505,0.439,0.877,0.328
+"Rule-based, no skill cleaning",0.874,0.747,0.671,0.954,0.192
+Rule-based fit score,0.877,0.755,0.692,0.958,0.195
+Hybrid (rules + NLP),0.855,0.71,0.678,0.959,0.159
+Logistic Regression,0.978,0.945,0.838,0.979,0.137
+LightGBM fit model,0.977,0.958,0.863,0.983,0.12

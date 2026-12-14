@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+lightgbm>=4.3
+spacy>=3.7
+rapidfuzz>=3.6
+matplotlib>=3.8
+openpyxl>=3.1
+# then: python -m spacy download en_core_web_md

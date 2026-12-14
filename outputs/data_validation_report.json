@@ -1,0 +1,74 @@
+{
+  "rows": 5000,
+  "columns": 34,
+  "skill_tokens": 20000,
+  "skill_tokens_with_typo": 1076,
+  "skill_tokens_unmapped": 0,
+  "unique_raw_skill_spellings": 212,
+  "canonical_skills": 30,
+  "resumes_with_skill_typo": 1006,
+  "resumes_with_duplicate_skill_after_cleaning": 0,
+  "tool_combos_raw_vs_clean": [
+    30,
+    15
+  ],
+  "missing_highest_education": 270,
+  "missing_education_field": 237,
+  "llm_degree_with_non_law_field": 1063,
+  "summary_years_mismatch": 0,
+  "senior_title_under_6yrs": 0,
+  "junior_title_over_4yrs": 0,
+  "mgmt_flag_on_junior_titles": 0,
+  "exact_duplicate_profiles": 0,
+  "keyword_stuffing_suspects_density_ge_0.85": 423,
+  "resume_length_words_range": [
+    48,
+    63
+  ],
+  "profile_completeness_range": [
+    0.55,
+    0.95
+  ],
+  "typo_examples": [
+    [
+      "Jaav",
+      54
+    ],
+    [
+      "Jvaa",
+      50
+    ],
+    [
+      "Pythno",
+      47
+    ],
+    [
+      "Pyhton",
+      46
+    ],
+    [
+      "Lniux",
+      46
+    ],
+    [
+      "Linxu",
+      40
+    ],
+    [
+      "Ptyhon",
+      39
+    ],
+    [
+      "Liunx",
+      36
+    ],
+    [
+      "Pytohn",
+      35
+    ],
+    [
+      "Dockre",
+      28
+    ]
+  ]
+}
